@@ -1,0 +1,1838 @@
+<!doctype html>
+<html lang="nl" data-mode="both" translate="no" class="notranslate">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>CADINVO · Staalengineering / Dịch vụ kỹ thuật thép</title>
+    <style>
+      :root {
+        --ink: #172a42;
+        --muted: #4d6076;
+        --blue: #24569d;
+        --pale: #eef5fc;
+        --border: #d9e3ed;
+        --soft: #f6f8fa;
+        --warm: #855017;
+        --nav: clamp(224px, 19vw, 298px);
+        --pad: clamp(24px, 4.1vw, 82px);
+        font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+        color: var(--ink);
+        background: white;
+        font-size: 16px;
+        line-height: 1.55;
+        font-synthesis-weight: auto;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+      }
+      button,
+      a {
+        font: inherit;
+      }
+      a {
+        color: var(--blue);
+      }
+      button {
+        color: inherit;
+        cursor: pointer;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #377bc8;
+        outline-offset: 3px;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      ol,
+      ul,
+      dl,
+      dd {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.17;
+        text-wrap: balance;
+      }
+      p {
+        max-width: 76ch;
+      }
+      code {
+        font:
+          0.88em "Cascadia Mono",
+          Consolas,
+          monospace;
+        overflow-wrap: anywhere;
+      }
+      .shell {
+        display: grid;
+        grid-template-columns: var(--nav) minmax(0, 1fr);
+        min-height: 100vh;
+      }
+      .side {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        height: 100dvh;
+        border-right: 1px solid var(--border);
+        padding: 38px clamp(16px, 2.1vw, 38px) 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+        background: #fff;
+        overflow: auto;
+      }
+      .brand img {
+        display: block;
+        width: min(167px, 90%);
+        height: auto;
+      }
+      .navlinks {
+        display: grid;
+        gap: 3px;
+      }
+      .navlinks a {
+        display: block;
+        text-decoration: none;
+        color: var(--muted);
+        border-left: 3px solid transparent;
+        padding: 9px 9px 9px 16px;
+        line-height: 1.35;
+      }
+      .navlinks a:hover {
+        background: var(--soft);
+      }
+      .navlinks a[aria-current] {
+        color: var(--blue);
+        background: var(--pale);
+        border-color: var(--blue);
+        border-radius: 0 5px 5px 0;
+      }
+      .navlinks a [lang="nl"],
+      .navlinks a [lang="vi"] {
+        display: block;
+      }
+      .navlinks a [lang="nl"] {
+        font-weight: 650;
+      }
+      .navlinks a [lang="vi"] {
+        font-size: 0.86rem;
+        margin-top: 2px;
+      }
+      .sidefoot {
+        margin-top: auto;
+        padding-top: 15px;
+        border-top: 1px solid var(--border);
+        font-size: 0.84rem;
+        color: var(--muted);
+      }
+      .sidefoot strong {
+        display: block;
+        color: var(--ink);
+      }
+      .menu {
+        display: none;
+      }
+      .main {
+        min-width: 0;
+        padding: 0 var(--pad) 60px;
+      }
+      .bar {
+        min-height: 78px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .date {
+        color: var(--muted);
+        font-size: 0.88rem;
+        white-space: nowrap;
+      }
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+      .switch {
+        display: flex;
+        gap: 2px;
+        border: 1px solid var(--border);
+        padding: 3px;
+        border-radius: 7px;
+      }
+      .switch button,
+      .print,
+      .menu {
+        border: 0;
+        background: #fff;
+        border-radius: 4px;
+        min-height: 32px;
+        padding: 4px 12px;
+        font-size: 0.86rem;
+      }
+      .switch button[aria-pressed="true"] {
+        background: var(--blue);
+        color: white;
+        font-weight: 650;
+      }
+      .switch button:hover:not([aria-pressed="true"]),
+      .print:hover,
+      .menu:hover {
+        background: var(--pale);
+      }
+      .print,
+      .menu {
+        border: 1px solid var(--border);
+        min-height: 40px;
+      }
+      .report-section {
+        padding: clamp(28px, 4vw, 64px) 0;
+        border-bottom: 1px solid var(--border);
+        scroll-margin-top: 20px;
+      }
+      .report-section:last-child {
+        border-bottom: 0;
+      }
+      .hero {
+        padding-top: clamp(28px, 3.3vw, 66px);
+      }
+      .status {
+        display: inline-block;
+        color: var(--blue);
+        background: var(--pale);
+        border-radius: 4px;
+        padding: 4px 10px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 16px;
+      }
+      .titlepair [lang],
+      .heading [lang] {
+        display: block;
+      }
+      .titlepair {
+        font-size: clamp(2.35rem, 4vw, 4.7rem);
+        font-weight: 700;
+        letter-spacing: -0.046em;
+      }
+      .titlepair [lang="vi"] {
+        font-size: 0.67em;
+        line-height: 1.3;
+        color: var(--muted);
+        letter-spacing: -0.026em;
+        margin-top: 5px;
+      }
+      .audience {
+        margin: 13px 0 28px;
+        color: var(--muted);
+        font-size: 0.93rem;
+      }
+      .sep {
+        color: #677c92;
+        margin: 0 0.4em;
+      }
+      .heading {
+        font-size: clamp(1.65rem, 2.45vw, 2.6rem);
+        font-weight: 680;
+        letter-spacing: -0.025em;
+        margin-bottom: 23px;
+      }
+      .heading [lang="vi"] {
+        font-size: 0.69em;
+        font-weight: 550;
+        color: var(--muted);
+        line-height: 1.4;
+        letter-spacing: 0;
+        margin-top: 2px;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: clamp(18px, 3.4vw, 64px);
+        row-gap: 12px;
+      }
+      .cols > * {
+        min-width: 0;
+      }
+      .coltag {
+        display: block;
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.045em;
+        color: var(--blue);
+        margin-bottom: 7px;
+      }
+      .callout {
+        border-left: 4px solid var(--blue);
+        border-radius: 0 8px 8px 0;
+        background: var(--pale);
+        padding: clamp(16px, 2vw, 29px);
+        margin: 22px 0;
+      }
+      .callout h2,
+      .callout h3 {
+        font-size: clamp(1.14rem, 1.5vw, 1.45rem);
+        margin: 0 0 8px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(12px, 2vw, 30px);
+        margin-top: 26px;
+      }
+      .stat {
+        padding: 12px 0 0;
+        border-top: 2px solid var(--border);
+        min-width: 0;
+      }
+      .stat strong {
+        display: block;
+        font-size: clamp(1rem, 1.3vw, 1.38rem);
+        color: var(--ink);
+        line-height: 1.35;
+      }
+      .stat strong [lang] {
+        display: block;
+      }
+      .stat small {
+        display: block;
+        font-size: 0.87rem;
+        line-height: 1.45;
+        color: var(--muted);
+        margin-top: 8px;
+      }
+      .stat small [lang] {
+        display: block;
+        margin-top: 4px;
+      }
+      .intro {
+        margin-bottom: 22px;
+      }
+      .importstats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1px;
+        background: var(--border);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        overflow: hidden;
+        margin: 20px 0;
+      }
+      .importstats > div {
+        background: #fff;
+        padding: clamp(12px, 1.8vw, 26px);
+      }
+      .importstats strong {
+        display: block;
+        font-size: clamp(1.8rem, 3vw, 3.1rem);
+        letter-spacing: -0.04em;
+        line-height: 1.1;
+        font-weight: 650;
+        color: var(--blue);
+      }
+      .importstats [lang] {
+        display: block;
+        font-size: 0.94rem;
+        margin-top: 3px;
+      }
+      .note {
+        padding: 16px 0 0;
+        margin-top: 17px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+      }
+      .tablescroll {
+        width: 100%;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 15px 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      thead th {
+        background: var(--soft);
+        font-size: 0.94rem;
+      }
+      th:first-child {
+        width: 23%;
+      }
+      th:nth-child(2) {
+        width: 36%;
+      }
+      .cellpair > [lang],
+      .stack > [lang] {
+        display: block;
+      }
+      .cellpair > [lang] + [lang] {
+        margin-top: 8px;
+      }
+      .cellpair {
+        font-size: 0.94rem;
+        line-height: 1.5;
+      }
+      tbody tr th {
+        font-weight: 650;
+        color: var(--blue);
+        padding-left: 0;
+      }
+      thead th [lang="vi"] {
+        font-weight: 500;
+      }
+      .steps {
+        list-style: none;
+        padding: 0;
+        counter-reset: step;
+      }
+      .steps li {
+        counter-increment: step;
+        position: relative;
+        padding: 23px 0 23px 45px;
+        border-top: 1px solid var(--border);
+      }
+      .steps li::before {
+        content: counter(step);
+        position: absolute;
+        top: 24px;
+        left: 0;
+        border-radius: 50%;
+        width: 29px;
+        height: 29px;
+        display: grid;
+        place-items: center;
+        background: var(--pale);
+        color: var(--blue);
+        font-weight: 750;
+        font-size: 0.88rem;
+      }
+      .rowhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 13px;
+      }
+      .rowhead h3,
+      .decision h3 {
+        font-weight: 650;
+        font-size: 1.15rem;
+      }
+      .rowhead small {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      .accept {
+        margin-top: 11px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      .accept b {
+        color: var(--ink);
+      }
+      .decision {
+        padding: 19px 0;
+        border-top: 1px solid var(--border);
+      }
+      .decision h3 {
+        margin-bottom: 12px;
+      }
+      .sources {
+        display: grid;
+        gap: 8px;
+        margin: 18px 0 0;
+        padding-left: 1.2em;
+        color: var(--muted);
+        font-size: 0.91rem;
+      }
+      .sources li {
+        padding-left: 0.2em;
+      }
+      .sources code {
+        color: var(--ink);
+      }
+      .skip {
+        position: fixed;
+        left: 10px;
+        top: -100px;
+        z-index: 20;
+        background: #fff;
+        padding: 8px;
+      }
+      .skip:focus {
+        top: 8px;
+      }
+      .js-only {
+        display: none;
+      }
+      .js .toolbar {
+        display: flex;
+      }
+      .mobilelabel {
+        display: none;
+      }
+      html[data-mode="nl"] [lang="vi"],
+      html[data-mode="vi"] [lang="nl"],
+      html:not([data-mode="both"]) .sep,
+      html:not([data-mode="both"]) .coltag {
+        display: none !important;
+      }
+      html:not([data-mode="both"]) .cols {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      html[data-mode="vi"] .titlepair [lang="vi"],
+      html[data-mode="vi"] .heading [lang="vi"] {
+        font-size: 1em;
+        color: var(--ink);
+        margin: 0;
+        line-height: 1.2;
+        font-weight: inherit;
+      }
+      html[data-mode="vi"] .navlinks a [lang="vi"] {
+        font-size: 1rem;
+        font-weight: 650;
+        margin: 0;
+      }
+      @media (min-width: 1560px) {
+        :root {
+          font-size: 17px;
+        }
+      }
+      @media (max-width: 1080px) {
+        :root {
+          --nav: 210px;
+          --pad: 24px;
+        }
+        .cols {
+          column-gap: 22px;
+        }
+        th,
+        td {
+          padding: 13px 9px;
+        }
+        .cellpair {
+          font-size: 0.91rem;
+        }
+      }
+      @media (max-width: 790px) {
+        .shell {
+          display: block;
+        }
+        .side {
+          position: sticky;
+          z-index: 5;
+          height: auto;
+          max-height: 88dvh;
+          padding: 12px 20px;
+          gap: 0;
+          border-right: 0;
+          border-bottom: 1px solid var(--border);
+        }
+        .brand {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+        }
+        .brand img {
+          width: 126px;
+        }
+        .js .menu {
+          display: block;
+        }
+        .js .side:not(.open) nav {
+          display: none;
+        }
+        .side nav {
+          padding-top: 12px;
+        }
+        .navlinks {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 4px;
+        }
+        .sidefoot {
+          display: none;
+        }
+        .report-section {
+          scroll-margin-top: 84px;
+        }
+        .bar {
+          min-height: 62px;
+        }
+        .main {
+          padding-bottom: 24px;
+        }
+        .titlepair {
+          font-size: clamp(2.25rem, 6vw, 3.25rem);
+        }
+      }
+      @media (max-width: 620px) {
+        :root {
+          --pad: 17px;
+        }
+        .cols {
+          grid-template-columns: 1fr;
+        }
+        .coltag {
+          margin-bottom: 2px;
+        }
+        .bar {
+          align-items: center;
+          gap: 8px;
+        }
+        .switch button {
+          padding: 4px 8px;
+        }
+        .toolbar {
+          gap: 5px;
+        }
+        .stat small {
+          font-size: 0.83rem;
+        }
+        .stats {
+          gap: 12px;
+          grid-template-columns: 1fr;
+        }
+        .stat {
+          display: grid;
+          grid-template-columns: minmax(98px, 0.68fr) 1.5fr;
+          gap: 10px;
+          padding-top: 8px;
+        }
+        .stat small {
+          margin: 0;
+        }
+        .importstats {
+          gap: 0;
+        }
+        .importstats > div {
+          padding: 12px 8px;
+          border-right: 1px solid var(--border);
+        }
+        .importstats > div:last-child {
+          border-right: 0;
+        }
+        .importstats [lang] {
+          font-size: 0.83rem;
+        }
+        .steps li {
+          padding-left: 38px;
+        }
+        .titlepair [lang="vi"] {
+          font-size: 0.72em;
+        }
+        .callout {
+          margin: 16px 0;
+        }
+        .report-section {
+          padding: 29px 0;
+        }
+        table,
+        tbody {
+          display: block;
+        }
+        thead {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          overflow: hidden;
+          clip-path: inset(50%);
+        }
+        tbody tr {
+          display: block;
+          padding: 16px 0;
+          border-top: 1px solid var(--border);
+        }
+        tbody tr th,
+        tbody tr td {
+          display: block;
+          width: 100% !important;
+          padding: 0;
+          border: 0;
+        }
+        tbody tr td {
+          padding: 10px 0 0;
+        }
+        .cellpair > [lang] + [lang] {
+          margin-top: 4px;
+        }
+        .mobilelabel {
+          display: block;
+          font-size: 0.83rem;
+          font-weight: 700;
+          color: var(--muted);
+          margin-bottom: 4px;
+        }
+        .navlinks a {
+          padding: 5px 7px;
+        }
+        .date {
+          font-size: 0.82rem;
+        }
+        .rowhead {
+          gap: 6px;
+        }
+      }
+      @media print {
+        @page {
+          margin: 15mm;
+        }
+        html,
+        body {
+          font-size: 10pt;
+        }
+        .shell {
+          display: block;
+        }
+        .side,
+        .toolbar,
+        .menu,
+        .skip {
+          display: none !important;
+        }
+        .main {
+          padding: 0;
+        }
+        .bar {
+          min-height: 0;
+          padding: 0 0 4mm;
+        }
+        .report-section {
+          padding: 6mm 0;
+          scroll-margin-top: 0;
+        }
+        .titlepair {
+          font-size: 28pt;
+        }
+        .heading {
+          font-size: 19pt;
+          margin-bottom: 3mm;
+        }
+        .cols {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 5mm;
+        }
+        .callout {
+          padding: 3mm;
+          border: 1px solid var(--border);
+          border-left: 3px solid var(--blue);
+        }
+        .stats {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 3mm;
+        }
+        .stat {
+          display: block;
+        }
+        table {
+          display: table;
+        }
+        thead {
+          position: static;
+          display: table-header-group;
+          clip-path: none;
+          width: auto;
+          height: auto;
+        }
+        tbody {
+          display: table-row-group;
+        }
+        tbody tr {
+          display: table-row;
+        }
+        tbody tr th,
+        tbody tr td {
+          display: table-cell;
+          width: auto !important;
+          padding: 2mm;
+          border-bottom: 1px solid var(--border);
+        }
+        .mobilelabel {
+          display: none;
+        }
+        .decision,
+        .steps li,
+        .callout,
+        .stat,
+        .importstats,
+        tr {
+          break-inside: avoid;
+        }
+        .heading,
+        .rowhead,
+        h3 {
+          break-after: avoid;
+        }
+        .steps li {
+          padding-top: 4mm;
+          padding-bottom: 4mm;
+        }
+        .steps li::before {
+          top: 4mm;
+        }
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Naar het rapport / Đến báo cáo</a>
+    <div class="shell">
+      <aside class="side" id="sidebar">
+        <div class="brand">
+          <img
+            src="data:image/png;base64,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"
+            alt="CADINVO"
+            width="408"
+            height="86"
+          /><button
+            class="menu"
+            id="menu"
+            type="button"
+            aria-expanded="false"
+            aria-controls="contents"
+          >
+            Inhoud / Mục lục
+          </button>
+        </div>
+        <nav
+          id="contents"
+          class="navlinks"
+          aria-label="Rapportinhoud / Mục lục báo cáo"
+        >
+          <a href="#advies" aria-current="location"
+            ><span lang="nl">Advies</span><span lang="vi">Đề xuất</span></a
+          ><a href="#import"
+            ><span lang="nl">Importproef</span
+            ><span lang="vi">Kết quả thử nhập</span></a
+          ><a href="#crm"
+            ><span lang="nl">CRM per processtap</span
+            ><span lang="vi">Khả năng của CRM</span></a
+          ><a href="#werk"
+            ><span lang="nl">Ontwikkelprioriteiten</span
+            ><span lang="vi">Ưu tiên phát triển</span></a
+          ><a href="#besluiten"
+            ><span lang="nl">Besluitvorming</span
+            ><span lang="vi">Việc cần quyết định</span></a
+          ><a href="#bronnen"
+            ><span lang="nl">Onderbouwing</span
+            ><span lang="vi">Căn cứ đối chiếu</span></a
+          >
+        </nav>
+        <div class="sidefoot">
+          <strong>CADINVO &nbsp;·&nbsp; #210</strong
+          ><span lang="nl">Interne bespreking</span
+          ><span lang="vi" style="display: block">Thảo luận nội bộ</span>
+        </div>
+      </aside>
+      <main class="main" id="main" tabindex="-1">
+        <header class="bar">
+          <time class="date" datetime="2026-11-30"
+            ><span lang="nl">30 november 2026</span
+            ><span class="sep" aria-hidden="true">/</span
+            ><span lang="vi">30/11/2026</span></time
+          >
+          <div class="toolbar js-only">
+            <div
+              class="switch"
+              role="group"
+              aria-label="Weergavetaal / Ngôn ngữ hiển thị"
+            >
+              <button
+                type="button"
+                data-set-mode="both"
+                aria-label="Nederlands en Tiếng Việt"
+                aria-pressed="true"
+              >
+                NL + VI</button
+              ><button
+                type="button"
+                data-set-mode="nl"
+                aria-label="Nederlands"
+                aria-pressed="false"
+              >
+                NL</button
+              ><button
+                type="button"
+                data-set-mode="vi"
+                aria-label="Tiếng Việt"
+                aria-pressed="false"
+              >
+                VI
+              </button>
+            </div>
+            <button type="button" id="print" class="print">
+              Afdrukken / In
+            </button>
+          </div>
+        </header>
+        <section
+          id="advies"
+          class="report-section hero"
+          tabindex="-1"
+          aria-labelledby="head-0"
+        >
+          <div class="status">
+            <span lang="nl">Concept ter bespreking</span
+            ><span class="sep" aria-hidden="true">/</span
+            ><span lang="vi">Bản xem trước</span>
+          </div>
+          <h1 class="titlepair" id="head-0">
+            <span lang="nl">Staalengineering in CADCRM</span
+            ><span lang="vi">Dịch vụ kỹ thuật thép trên CADCRM</span>
+          </h1>
+          <p class="audience">
+            <span lang="nl">Advies voor Daniel en het team in Vietnam</span
+            ><span class="sep" aria-hidden="true">/</span
+            ><span lang="vi">Đề xuất gửi Daniel và team Việt Nam</span>
+          </p>
+          <div class="callout">
+            <div class="cols">
+              <div lang="nl">
+                <h2>Start met de eerste klanten</h2>
+                <p>
+                  Vietnam kan de eerste prospects vandaag al onderzoeken in het
+                  gedeelde Lead Register. Zodra het aanbod, de Tekla-capaciteit
+                  en de intake zijn bevestigd, kan het team projectscans
+                  aannemen. Geef ontwikkeling eerst twee opdrachten. Behoud de
+                  onderzoeksgegevens bij import en verbind elke offerte met de
+                  oorspronkelijke aanvraag.
+                </p>
+              </div>
+              <div lang="vi">
+                <h2>Bắt đầu với nhóm khách đầu tiên</h2>
+                <p>
+                  Team Việt Nam có thể xác minh nhóm khách tiềm năng đầu tiên
+                  ngay trong Lead Register dùng chung. Khi đã xác nhận dịch vụ
+                  chào bán, nhân lực Tekla và kênh tiếp nhận, team có thể nhận
+                  hồ sơ đánh giá dự án. Dev nên ưu tiên giữ đủ dữ liệu nghiên
+                  cứu khi nhập và liên kết mỗi báo giá với yêu cầu ban đầu.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="cols">
+            <p lang="nl">
+              De campagne richt zich eerst op kleine staalbouwers en
+              werkplaatsen in Noord-Brabant en Limburg. CADINVO helpt hen meer
+              opdrachten aan te nemen met externe tekencapaciteit. Dezelfde
+              werkwijze moet later ook andere CADINVO-diensten ondersteunen.
+            </p>
+            <p lang="vi">
+              Chiến dịch bắt đầu với các xưởng và nhà thầu thép nhỏ ở
+              Noord-Brabant và Limburg. CADINVO cung cấp năng lực triển khai bản
+              vẽ để họ nhận thêm công trình. Quy trình này sẽ được dùng lại cho
+              các dịch vụ khác của CADINVO.
+            </p>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <strong
+                ><span lang="nl">December 2026</span
+                ><span lang="vi">Tháng 12/2026</span></strong
+              ><small
+                ><span lang="nl"
+                  >Beoogde commerciële start zodra de intake werkt en capaciteit
+                  beschikbaar is.</span
+                ><span lang="vi"
+                  >Mốc dự kiến mở bán khi kênh tiếp nhận hoạt động và có người
+                  nhận việc.</span
+                ></small
+              >
+            </div>
+            <div class="stat">
+              <strong
+                ><span lang="nl">3 tekenaars</span
+                ><span lang="vi">3 kỹ thuật viên</span></strong
+              ><small
+                ><span lang="nl"
+                  >Doel medio 2027, met structureel voldoende opdrachten.</span
+                ><span lang="vi"
+                  >Mục tiêu giữa 2027, có đủ việc ổn định cho 3 người triển khai
+                  bản vẽ.</span
+                ></small
+              >
+            </div>
+            <div class="stat">
+              <strong
+                ><span lang="nl">5 tekenaars</span
+                ><span lang="vi">5 kỹ thuật viên</span></strong
+              ><small
+                ><span lang="nl"
+                  >Doel eind 2027, gemeten aan de werkelijke
+                  opdrachtenportefeuille.</span
+                ><span lang="vi"
+                  >Mục tiêu cuối 2027, tính theo khối lượng công việc thực
+                  tế.</span
+                ></small
+              >
+            </div>
+          </div>
+        </section>
+        <section
+          class="report-section"
+          id="import"
+          aria-labelledby="head-1"
+          tabindex="-1"
+        >
+          <h2 class="heading" id="head-1">
+            <span lang="nl">Wat houdt de import over?</span
+            ><span lang="vi">Bộ nhập giữ lại được gì?</span>
+          </h2>
+          <div class="cols">
+            <p lang="nl">
+              Het overgedragen Excelbestand is in het geheugen naar CSV omgezet
+              en met de huidige importfunctie getest op een leeg proefregister.
+              Dit was uitsluitend een voorvertoning.
+            </p>
+            <p lang="vi">
+              File Excel bàn giao được chuyển sang CSV trong bộ nhớ rồi chạy qua
+              chức năng nhập hiện tại trên danh bạ thử trống. Phép thử chỉ xem
+              trước kết quả.
+            </p>
+          </div>
+          <div class="importstats">
+            <div>
+              <strong>129</strong><span lang="nl">Bedrijven in het bestand</span
+              ><span lang="vi">Công ty trong file</span>
+            </div>
+            <div>
+              <strong>69 / 60</strong
+              ><span lang="nl">Noord-Brabant en Limburg</span
+              ><span lang="vi">Lần lượt tại Noord-Brabant và Limburg</span>
+            </div>
+            <div>
+              <strong>12 / 73 / 44</strong
+              ><span lang="nl">Oorspronkelijke prioriteit A / B / C</span
+              ><span lang="vi">Hạng A / B / C trong file gốc</span>
+            </div>
+          </div>
+          <div class="cols">
+            <p lang="nl">
+              Alle 129 bedrijfsnamen kwamen mee. De import sloeg de provincie,
+              oorspronkelijke prioriteit, selectiegrond, informatie over
+              tekencapaciteit en bron-URL over. De kolommen voor
+              website/LinkedIn en contactpersoon waren al leeg in het
+              bronbestand.
+            </p>
+            <p lang="vi">
+              Bộ nhập đọc đủ 129 tên công ty nhưng bỏ qua tỉnh, hạng ưu tiên ban
+              đầu, lý do lựa chọn, thông tin về năng lực vẽ và URL nguồn. Hai
+              cột website/LinkedIn và người liên hệ vốn đã trống trong file gốc.
+            </p>
+          </div>
+          <div class="note">
+            <div class="cols">
+              <p lang="nl">
+                Begin handmatig met de 12 oorspronkelijk als A aangemerkte
+                bedrijven. Controleer bron, behoefte, bestaande relatie en
+                contactmogelijkheid. Behandel bestaande en voormalige klanten
+                via de eigen relatiebeheerder.
+              </p>
+              <p lang="vi">
+                Bắt đầu xác minh thủ công 12 công ty được xếp hạng A trong file.
+                Kiểm tra nguồn, nhu cầu, quan hệ hiện có và điều kiện liên hệ.
+                Chuyển khách hiện tại và khách cũ cho người đang phụ trách quan
+                hệ.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section
+          class="report-section"
+          id="crm"
+          aria-labelledby="head-2"
+          tabindex="-1"
+        >
+          <h2 class="heading" id="head-2">
+            <span lang="nl">CRM per processtap</span
+            ><span lang="vi">Khả năng của CRM</span>
+          </h2>
+          <div class="intro">
+            <div class="cols">
+              <p lang="nl">
+                Het overzicht beschrijft de onderzochte code. Controleer
+                toegangsrechten en koppelingen in de beoogde omgeving voordat
+                het team klantgegevens verwerkt.
+              </p>
+              <p lang="vi">
+                Bảng dưới đây phản ánh mã nguồn đã kiểm tra. Trước khi xử lý dữ
+                liệu khách hàng, team cần kiểm tra quyền truy cập và các kết nối
+                trên môi trường sẽ sử dụng.
+              </p>
+            </div>
+          </div>
+          <div class="tablescroll">
+            <table aria-labelledby="head-2">
+              <thead>
+                <tr>
+                  <th scope="col">
+                    <span class="stack"
+                      ><span lang="nl">Processtap</span
+                      ><span lang="vi">Bước công việc</span></span
+                    >
+                  </th>
+                  <th scope="col">
+                    <span class="stack"
+                      ><span lang="nl">Bruikbaar voor de pilot</span
+                      ><span lang="vi">Dùng được cho đợt thử</span></span
+                    >
+                  </th>
+                  <th scope="col">
+                    <span class="stack"
+                      ><span lang="nl">Aanvulling of controle</span
+                      ><span lang="vi">Cần bổ sung hoặc kiểm tra</span></span
+                    >
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" class="cellpair">
+                    <span lang="nl">Prospectonderzoek</span
+                    ><span lang="vi">Nghiên cứu khách tiềm năng</span>
+                  </th>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Bruikbaar voor de pilot</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Dùng được cho đợt thử</span>
+                    </div>
+                    <span lang="nl"
+                      >Gebruik <code>/business/leads/register</code> voor
+                      gedeelde dossiers. Controle op naam en domein,
+                      vergelijking met CRM-relaties, bronvermelding,
+                      kwalificatie en contactblokkades zijn aanwezig.</span
+                    ><span lang="vi"
+                      >Dùng <code>/business/leads/register</code> để lưu hồ sơ
+                      chung. CRM hỗ trợ kiểm tra trùng theo tên và tên miền, đối
+                      chiếu quan hệ khách hàng, ghi nguồn, đánh giá và chặn liên
+                      hệ.</span
+                    >
+                  </td>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Aanvulling of controle</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Cần bổ sung hoặc kiểm tra</span>
+                    </div>
+                    <span lang="nl"
+                      >Geef de onderzoeker toegang. De algemene werkruimte op
+                      <code>/business/leads</code> bewaart invoer lokaal in de
+                      browser. Een periodieke zoekopdracht per gemeente en
+                      automatische broncontrole zijn in deze code niet
+                      aangetroffen.</span
+                    ><span lang="vi"
+                      >Cấp quyền cho người nghiên cứu. Vùng làm việc chung tại
+                      <code>/business/leads</code> lưu dữ liệu trong trình
+                      duyệt. Chưa thấy chức năng quét theo địa phương định kỳ và
+                      tự động kiểm tra lại nguồn.</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="cellpair">
+                    <span lang="nl">Eerste contact en opvolging</span
+                    ><span lang="vi">Liên hệ lần đầu và theo dõi</span>
+                  </th>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Bruikbaar voor de pilot</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Dùng được cho đợt thử</span>
+                    </div>
+                    <span lang="nl"
+                      >Het register legt verzonden berichten en reacties vast en
+                      toont wanneer opvolging nodig is. De LinkedIn-werkruimte
+                      ondersteunt AI-concepten en menselijke beoordeling.</span
+                    ><span lang="vi"
+                      >Sổ lead ghi nhận thư đã gửi, phản hồi và hạn liên hệ lại.
+                      Công cụ LinkedIn hỗ trợ AI soạn nháp và cho người dùng
+                      duyệt.</span
+                    >
+                  </td>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Aanvulling of controle</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Cần bổ sung hoặc kiểm tra</span>
+                    </div>
+                    <span lang="nl"
+                      >Voor de eerste e-mail controleert een medewerker of
+                      contact is toegestaan, keurt de tekst goed, verstuurt hem
+                      en registreert de uitkomst. Het register zelf verstuurt
+                      geen e-mail. Een openbare bron of hoge prioriteit bewijst
+                      geen toestemming.</span
+                    ><span lang="vi"
+                      >Với email đầu tiên, người phụ trách kiểm tra điều kiện
+                      liên hệ, duyệt nội dung, gửi và ghi kết quả. Bản thân sổ
+                      lead chưa gửi email. Nguồn công khai hoặc hạng ưu tiên cao
+                      chưa đủ để kết luận có quyền liên hệ.</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="cellpair">
+                    <span lang="nl">Projectscan en offerte</span
+                    ><span lang="vi">Đánh giá dự án và báo giá</span>
+                  </th>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Bruikbaar voor de pilot</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Dùng được cho đợt thử</span>
+                    </div>
+                    <span lang="nl"
+                      >De Outlook-projectinbox ondersteunt handmatige intake.
+                      WORK beheert offertes, projecten, werkpakketten en
+                      facturen. Een geaccepteerde offerte wordt aan een project
+                      gekoppeld.</span
+                    ><span lang="vi"
+                      >Hộp thư dự án Outlook hỗ trợ tiếp nhận thủ công. WORK
+                      quản lý báo giá, dự án, gói công việc và hóa đơn. Khi báo
+                      giá được chấp nhận, hệ thống liên kết nó với dự án.</span
+                    >
+                  </td>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Aanvulling of controle</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Cần bổ sung hoặc kiểm tra</span>
+                    </div>
+                    <span lang="nl"
+                      >Een doorlopende koppeling van aanvraag naar bronlead en
+                      offerte ontbreekt in de onderzochte route. Gebruik bij de
+                      start een gecontroleerd e-mailadres of een getest bestaand
+                      websiteformulier, ook voor aanvragen zonder
+                      IFC-bestand.</span
+                    ><span lang="vi"
+                      >Chưa thấy liên kết xuyên suốt từ yêu cầu mới đến lead gốc
+                      và báo giá. Giai đoạn đầu có thể nhận qua email do team
+                      quản lý hoặc form website đã kiểm tra, kể cả khi khách
+                      chưa có file IFC.</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="cellpair">
+                    <span lang="nl">Capaciteit en levering</span
+                    ><span lang="vi">Năng lực và bàn giao</span>
+                  </th>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Bruikbaar voor de pilot</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Dùng được cho đợt thử</span>
+                    </div>
+                    <span lang="nl"
+                      >PLANNING toont de werklast over vier weken per
+                      medewerker, met deadlines en verlof. Een geconfigureerd
+                      klantportaal biedt toegang tot gedeelde bestanden en
+                      downloads.</span
+                    ><span lang="vi"
+                      >PLANNING hiển thị tải công việc bốn tuần theo từng người,
+                      có xét hạn giao và ngày nghỉ. Portal đã cấu hình cho phép
+                      khách truy cập và tải tệp được chia sẻ.</span
+                    >
+                  </td>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Aanvulling of controle</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Cần bổ sung hoặc kiểm tra</span>
+                    </div>
+                    <span lang="nl"
+                      >Commerciële reserveringen met geboekte, gebruikte en
+                      resterende uren per klant zijn nog te toetsen en aan te
+                      vullen. Een IFC-viewer met versiegebonden klantakkoord en
+                      hergoedkeuring is niet aangetroffen. Leg versie, datum en
+                      bevoegde beoordelaar voorlopig handmatig vast.</span
+                    ><span lang="vi"
+                      >Cần kiểm tra và bổ sung theo dõi số giờ khách đã đặt, đã
+                      dùng và còn lại theo thỏa thuận. Chưa thấy trình xem IFC
+                      có duyệt theo phiên bản và yêu cầu duyệt lại khi đổi bản.
+                      Trước mắt ghi rõ phiên bản, ngày duyệt và người có thẩm
+                      quyền.</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="cellpair">
+                    <span lang="nl">Weekrapportage</span
+                    ><span lang="vi">Báo cáo tuần</span>
+                  </th>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Bruikbaar voor de pilot</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Dùng được cho đợt thử</span>
+                    </div>
+                    <span lang="nl"
+                      >Het register telt onder meer geverifieerde prospects,
+                      contactklare dossiers, vervolgacties en reacties. De
+                      Weekly Digest bevat operationele en financiële
+                      gegevens.</span
+                    ><span lang="vi"
+                      >Sổ lead thống kê khách đã xác minh, hồ sơ sẵn sàng liên
+                      hệ, việc cần theo dõi và phản hồi. Weekly Digest có dữ
+                      liệu vận hành và tài chính.</span
+                    >
+                  </td>
+                  <td class="cellpair">
+                    <div class="mobilelabel" aria-hidden="true">
+                      <span lang="nl">Aanvulling of controle</span
+                      ><span class="sep" aria-hidden="true">/</span
+                      ><span lang="vi">Cần bổ sung hoặc kiểm tra</span>
+                    </div>
+                    <span lang="nl"
+                      >Voor het maandagrapport ontbreken de samenhang per dienst
+                      tussen marktdekking, projectscans, offertes en gewonnen
+                      werk, plus knelpunten en besluiten. Maak het eerste
+                      overzicht handmatig en sluit de cijfers aan op LEAD en
+                      WORK.</span
+                    ><span lang="vi"
+                      >Báo cáo thứ Hai còn thiếu chuỗi số liệu theo dịch vụ từ
+                      độ phủ thị trường đến yêu cầu đánh giá, báo giá và dự án
+                      thắng, cùng vướng mắc và quyết định cần duyệt. Tuần đầu có
+                      thể tổng hợp thủ công và đối chiếu với LEAD, WORK.</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section
+          class="report-section"
+          id="werk"
+          aria-labelledby="head-3"
+          tabindex="-1"
+        >
+          <h2 class="heading" id="head-3">
+            <span lang="nl">Ontwikkelprioriteiten</span
+            ><span lang="vi">Ưu tiên phát triển</span>
+          </h2>
+          <div class="intro">
+            <div class="cols">
+              <p lang="nl">
+                Voorgestelde volgorde voor de pilot. De ramingen zijn een eerste
+                inschatting in ontwikkelaarsdagen voor één ontwikkelaar, bij
+                hergebruik van de bestaande CRM-onderdelen en het huidige
+                intakekanaal. De technische eigenaar stelt ze na een korte
+                controle bij.
+              </p>
+              <p lang="vi">
+                Thứ tự đề xuất cho đợt thử. Các con số là ước lượng sơ bộ theo
+                ngày công của một lập trình viên, với giả định dùng lại thành
+                phần CRM và kênh tiếp nhận hiện tại. Người phụ trách kỹ thuật sẽ
+                điều chỉnh sau khi kiểm tra thực tế.
+              </p>
+            </div>
+          </div>
+          <ol class="steps">
+            <li>
+              <div class="rowhead">
+                <h3>
+                  <span lang="nl">Pilot openen</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">Mở đợt thử</span>
+                </h3>
+                <small
+                  ><span lang="nl">½–1 dag</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">½–1 ngày</span></small
+                >
+              </div>
+              <div class="cols">
+                <p lang="nl">
+                  Vietnamese proceseigenaar en CRM-beheerder testen samen de
+                  rechten, een gedeeld prospectdossier en het intakekanaal.
+                  Marketing onderzoekt parallel de eerste A-prospects en warme
+                  relaties.
+                </p>
+                <p lang="vi">
+                  Người phụ trách quy trình tại Việt Nam và quản trị CRM kiểm
+                  tra quyền, một hồ sơ lead dùng chung và kênh nhận yêu cầu.
+                  Marketing đồng thời xác minh nhóm A và các mối quan hệ sẵn có.
+                </p>
+              </div>
+              <div class="accept">
+                <div class="cols">
+                  <p lang="nl">
+                    <b>Gereed zodra</b> · Een tweede bevoegde gebruiker ziet het
+                    dossier. Eén proefaanvraag bereikt de aangewezen medewerker.
+                  </p>
+                  <p lang="vi">
+                    <b>Nghiệm thu</b> · Một người dùng khác có quyền nhìn thấy
+                    hồ sơ. Một yêu cầu thử đến đúng người tiếp nhận.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="rowhead">
+                <h3>
+                  <span lang="nl">Brongegevens behouden bij import</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">Giữ dữ liệu nguồn khi nhập</span>
+                </h3>
+                <small
+                  ><span lang="nl">2–4 dagen</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">2–4 ngày</span></small
+                >
+              </div>
+              <div class="cols">
+                <p lang="nl">
+                  Breid de bestaande CSV-import uit voor de Nederlandse
+                  kolomnamen. Bewaar provincie, plaats, selectiegrond,
+                  oorspronkelijke klasse en bron. Houd de commerciële klasse
+                  gescheiden van bewijssterkte en contactstatus.
+                </p>
+                <p lang="vi">
+                  Mở rộng bộ nhập CSV hiện có để nhận đúng các cột tiếng Hà Lan.
+                  Lưu tỉnh, địa phương, lý do chọn, hạng gốc và nguồn. Phân biệt
+                  hạng thương mại với độ tin cậy của bằng chứng và trạng thái
+                  được liên hệ.
+                </p>
+              </div>
+              <div class="accept">
+                <div class="cols">
+                  <p lang="nl">
+                    <b>Gereed zodra</b> · 129 regels zijn herleidbaar tot de
+                    bron. Herimport maakt geen duplicaten en zet geen prospect
+                    automatisch op contactklaar.
+                  </p>
+                  <p lang="vi">
+                    <b>Nghiệm thu</b> · Truy được nguồn của cả 129 dòng. Nhập
+                    lại không sinh bản ghi trùng và không tự chuyển lead sang
+                    trạng thái sẵn sàng liên hệ.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="rowhead">
+                <h3>
+                  <span lang="nl">Van aanvraag naar offerte</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">Nối yêu cầu với báo giá</span>
+                </h3>
+                <small
+                  ><span lang="nl">3–6 dagen</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">3–6 ngày</span></small
+                >
+              </div>
+              <div class="cols">
+                <p lang="nl">
+                  Geef de aanvraag een uniek kenmerk, eigenaar, dienst en
+                  opvolgdatum. Hergebruik de bestaande klant en bewaar de
+                  bronlead op de offerte. Beproef één projectscan zonder en één
+                  met bijlage.
+                </p>
+                <p lang="vi">
+                  Gắn mã yêu cầu, người phụ trách, dịch vụ và hạn phản hồi. Dùng
+                  lại hồ sơ khách hiện có và giữ liên kết lead gốc trên báo giá.
+                  Thử một yêu cầu không có tệp và một yêu cầu có tệp.
+                </p>
+              </div>
+              <div class="accept">
+                <div class="cols">
+                  <p lang="nl">
+                    <b>Gereed zodra</b> · Vanuit de offerte is de aanvraag terug
+                    te vinden. Herhalen levert één dossier op. Eerste
+                    inhoudelijke reactie binnen één werkdag. Bij voldoende
+                    informatie een prijsindicatie en planning binnen twee
+                    werkdagen.
+                  </p>
+                  <p lang="vi">
+                    <b>Nghiệm thu</b> · Từ báo giá truy ngược được yêu cầu. Thao
+                    tác lại vẫn chỉ có một hồ sơ. Mục tiêu là phản hồi nội dung
+                    trong một ngày làm việc và đưa giá cùng lịch sơ bộ trong hai
+                    ngày làm việc khi đủ đầu vào.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="rowhead">
+                <h3>
+                  <span lang="nl">Eén pagina voor maandag</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">Một trang cho báo cáo thứ Hai</span>
+                </h3>
+                <small
+                  ><span lang="nl">1–3 dagen</span
+                  ><span class="sep" aria-hidden="true">/</span
+                  ><span lang="vi">1–3 ngày</span></small
+                >
+              </div>
+              <div class="cols">
+                <p lang="nl">
+                  Voeg aan de bestaande rapportage een week- en dienstfilter
+                  toe. Toon gevonden, geverifieerde en benaderde bedrijven,
+                  reacties, scans, offertes en gewonnen werk, gevolgd door
+                  dataknelpunten en open besluiten.
+                </p>
+                <p lang="vi">
+                  Bổ sung bộ lọc tuần và dịch vụ vào báo cáo hiện có. Hiển thị
+                  số công ty tìm được, đã xác minh, đã liên hệ, số phản hồi, yêu
+                  cầu đánh giá, báo giá và dự án thắng, rồi ghi vướng mắc dữ
+                  liệu và quyết định cần duyệt.
+                </p>
+              </div>
+              <div class="accept">
+                <div class="cols">
+                  <p lang="nl">
+                    <b>Gereed zodra</b> · De cijfers zijn te herleiden tot LEAD
+                    en WORK. De eigenaar vermeldt expliciet wanneer Daniel geen
+                    besluit hoeft te nemen.
+                  </p>
+                  <p lang="vi">
+                    <b>Nghiệm thu</b> · Đối chiếu được số liệu với LEAD và WORK.
+                    Người phụ trách ghi rõ khi không có việc cần Daniel quyết
+                    định.
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </section>
+        <section
+          class="report-section"
+          id="besluiten"
+          aria-labelledby="head-4"
+          tabindex="-1"
+        >
+          <h2 class="heading" id="head-4">
+            <span lang="nl">Besluitvorming</span
+            ><span lang="vi">Việc cần quyết định</span>
+          </h2>
+          <div class="intro">
+            <div class="cols">
+              <p lang="nl">
+                Vietnam kan onderzoek en voorbereiding binnen de afgesproken
+                middelen starten. Onderstaande verdeling maakt duidelijk wie het
+                dagelijkse werk organiseert en welke toezeggingen een besluit
+                van Daniel vragen.
+              </p>
+              <p lang="vi">
+                Team Việt Nam có thể bắt đầu nghiên cứu và chuẩn bị trong phạm
+                vi nguồn lực đã thống nhất. Phân công dưới đây làm rõ ai điều
+                phối công việc và cam kết nào cần Daniel quyết định.
+              </p>
+            </div>
+          </div>
+          <article class="decision">
+            <h3>
+              <span lang="nl">Team Vietnam</span
+              ><span class="sep" aria-hidden="true">/</span
+              ><span lang="vi">Team Việt Nam</span>
+            </h3>
+            <div class="cols">
+              <p lang="nl">
+                Wijs één proceseigenaar aan, met een vervanger voor intake.
+                Bevestig welke Tekla-tekenaar beschikbaar is, wie de technische
+                vrijgave verzorgt en wie de eerste prospects controleert.
+              </p>
+              <p lang="vi">
+                Chỉ định một người phụ trách toàn bộ quy trình và một người thay
+                thế khi nhận yêu cầu. Xác nhận ai có thể nhận việc Tekla, ai
+                duyệt kỹ thuật trước bàn giao và ai xác minh nhóm khách đầu
+                tiên.
+              </p>
+            </div>
+          </article>
+          <article class="decision">
+            <h3>
+              <span lang="nl">Daniel en commercieel management</span
+              ><span class="sep" aria-hidden="true">/</span
+              ><span lang="vi">Daniel và quản lý kinh doanh</span>
+            </h3>
+            <div class="cols">
+              <p lang="nl">
+                Bevestig welke dienst en leveringsomvang het team mag aanbieden,
+                wie offertes mag goedkeuren en welke commerciële voorwaarden
+                gelden. Leg investeringen, een betaalde proef of de aanstelling
+                van een parttimespecialist apart voor.
+              </p>
+              <p lang="vi">
+                Xác nhận dịch vụ và phạm vi bàn giao được chào bán, người được
+                duyệt báo giá và điều khoản thương mại. Trình riêng các khoản
+                đầu tư, thử việc có trả phí hoặc tuyển chuyên viên bán thời
+                gian.
+              </p>
+            </div>
+          </article>
+          <article class="decision">
+            <h3>
+              <span lang="nl">Na de eerste opdrachten</span
+              ><span class="sep" aria-hidden="true">/</span
+              ><span lang="vi">Sau các dự án đầu tiên</span>
+            </h3>
+            <div class="cols">
+              <p lang="nl">
+                Automatiseer eerst de onderzoeksbron die aantoonbaar bruikbare
+                prospects oplevert. Toets bij landelijke uitbreiding de huidige
+                weergave- en tellimiet van 2.000 bedrijven. Gebruik echte
+                projecturen voor prijsstelling per kilogram. Beoordeel
+                IFC-goedkeuring en verdergaande automatische communicatie
+                afzonderlijk.
+              </p>
+              <p lang="vi">
+                Tự động hóa trước nguồn nghiên cứu đã cho thấy khả năng tìm được
+                khách phù hợp. Khi mở rộng toàn Hà Lan, kiểm tra giới hạn hiển
+                thị và thống kê hiện tại là 2.000 công ty. Dùng giờ làm thực tế
+                để đánh giá giá theo kg. Xét duyệt riêng việc duyệt IFC và tăng
+                mức tự động hóa liên hệ.
+              </p>
+            </div>
+          </article>
+        </section>
+        <section
+          class="report-section"
+          id="bronnen"
+          aria-labelledby="head-5"
+          tabindex="-1"
+        >
+          <h2 class="heading" id="head-5">
+            <span lang="nl">Onderbouwing</span
+            ><span lang="vi">Căn cứ đối chiếu</span>
+          </h2>
+          <div class="cols">
+            <p lang="nl">
+              Beoordeeld op 30 november 2026 op de lokale branch
+              <code>main</code>, commit <code>ee3a29f</code>. De bevindingen
+              gaan over deze checkout. Productieconfiguratie, verleende rechten,
+              live mailbox en beschikbare personeelsuren moeten nog op de
+              doelomgeving worden bevestigd.
+            </p>
+            <p lang="vi">
+              Đối chiếu ngày 30/11/2026 trên nhánh <code>main</code> tại máy,
+              commit <code>ee3a29f</code>. Các kết luận áp dụng cho bản mã này.
+              Cấu hình production, quyền thực tế, hộp thư đang dùng và số giờ
+              nhân sự có thể nhận việc vẫn cần được xác nhận.
+            </p>
+          </div>
+          <div class="note">
+            <div class="cols">
+              <p lang="nl">
+                Van 82 geselecteerde tests voor het register, outreach, planning
+                en portal slaagden er 81. Eén portaltest kon het bestand van een
+                oude Base44-analyseplug-in niet vinden. In de importproef zijn
+                geen CRM-records aangemaakt.
+              </p>
+              <p lang="vi">
+                Trong 82 test chọn lọc về sổ lead, liên hệ, lập lịch và portal,
+                81 test đạt. Một test portal không tìm thấy file của plugin phân
+                tích Base44 cũ. Phép thử nhập dữ liệu không tạo hồ sơ trong CRM.
+              </p>
+            </div>
+          </div>
+          <ul class="sources">
+            <li>
+              <div class="cols">
+                <span lang="nl"
+                  >Opdracht #210, bericht #1 en de overdracht van 27 november
+                  2026, met name de uitvoeringsprioriteiten en WP04 over
+                  CRM-integratie.</span
+                ><span lang="vi"
+                  >Task #210, tin nhắn #1 và bộ bàn giao ngày 27/11/2026, đặc
+                  biệt là các ưu tiên triển khai và gói WP04 về tích hợp
+                  CRM.</span
+                >
+              </div>
+            </li>
+            <li>
+              <div class="cols">
+                <span lang="nl"
+                  >Bronbestand voor de importproef, werkblad <i>Prospects</i>,
+                  rijen 2–130.</span
+                ><span lang="vi"
+                  >File dùng cho phép thử nhập, sheet <i>Prospects</i>, dòng
+                  2–130.</span
+                >
+              </div>
+              <div><code>CADINVO_prospectonderzoek_staalbouw.xlsx</code></div>
+            </li>
+            <li>
+              <div class="cols">
+                <span lang="nl"
+                  >Import, kwalificatie en handmatige registratie van
+                  contactmomenten.</span
+                ><span lang="vi"
+                  >Bộ nhập, quy tắc đánh giá và ghi nhận lịch sử liên hệ.</span
+                >
+              </div>
+              <div>
+                <code>packages/shared/src/leadRegister.js</code><br /><code
+                  >packages/legacy-functions/functions/leadRegister/handler.js</code
+                ><br /><code>packages/shared/src/outreachHandler.js</code>
+              </div>
+            </li>
+            <li>
+              <div class="cols">
+                <span lang="nl"
+                  >Offerteconversie, capaciteitsprognose, portaalfuncties en
+                  weekrapportage.</span
+                ><span lang="vi"
+                  >Chuyển báo giá thành dự án, dự báo năng lực, chức năng portal
+                  và báo cáo tuần.</span
+                >
+              </div>
+              <div>
+                <code>packages/sales/quotations/acceptQuotation.ts</code
+                ><br /><code>apps/web/src/lib/capacityForecast.js</code
+                ><br /><code>packages/shared/src/clientPortalRuntime.js</code
+                ><br /><code
+                  >apps/api/src/modules/work/operational-insights.ts</code
+                >
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <script>
+      (() => {
+        const root = document.documentElement;
+        const modes = [...document.querySelectorAll("[data-set-mode]")];
+        const side = document.getElementById("sidebar");
+        const menu = document.getElementById("menu");
+        const links = [...document.querySelectorAll(".navlinks a")];
+        const sections = links.map((link) =>
+          document.getElementById(link.hash.slice(1)),
+        );
+        const menuLabels = {
+          both: "Inhoud / Mục lục",
+          nl: "Inhoud",
+          vi: "Mục lục",
+        };
+        const printLabels = {
+          both: "Afdrukken / In",
+          nl: "Afdrukken",
+          vi: "In",
+        };
+        const skipLabels = {
+          both: "Naar het rapport / Đến báo cáo",
+          nl: "Naar het rapport",
+          vi: "Đến báo cáo",
+        };
+        const toolbar = document.querySelector(".switch");
+        const printButton = document.getElementById("print");
+        root.classList.add("js");
+        function mode(value) {
+          if (!["both", "nl", "vi"].includes(value)) value = "both";
+          root.dataset.mode = value;
+          root.lang = value === "vi" ? "vi" : "nl";
+          document.title =
+            value === "vi"
+              ? "CADINVO · Báo cáo triển khai dịch vụ thép"
+              : value === "nl"
+                ? "CADINVO · Staalengineering in CADCRM"
+                : "CADINVO · Staalengineering / Dịch vụ kỹ thuật thép";
+          menu.textContent = menuLabels[value];
+          printButton.textContent = printLabels[value];
+          document.querySelector(".skip").textContent = skipLabels[value];
+          toolbar.setAttribute(
+            "aria-label",
+            value === "vi"
+              ? "Ngôn ngữ hiển thị"
+              : value === "nl"
+                ? "Weergavetaal"
+                : "Weergavetaal / Ngôn ngữ hiển thị",
+          );
+          modes.forEach((button) =>
+            button.setAttribute(
+              "aria-pressed",
+              String(button.dataset.setMode === value),
+            ),
+          );
+          requestAnimationFrame(current);
+        }
+        modes.forEach((button) =>
+          button.addEventListener("click", () => mode(button.dataset.setMode)),
+        );
+        function closeMenu() {
+          side.classList.remove("open");
+          menu.setAttribute("aria-expanded", "false");
+        }
+        function current() {
+          const narrow = matchMedia("(max-width:790px)").matches;
+          const line = narrow ? 100 : 48;
+          let active = sections[0];
+          for (const section of sections)
+            if (section.getBoundingClientRect().top <= line) active = section;
+          if (
+            window.scrollY + window.innerHeight >=
+            document.documentElement.scrollHeight - 3
+          )
+            active = sections.at(-1);
+          for (const link of links) {
+            if (link.hash === "#" + active.id)
+              link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+          }
+        }
+        menu.addEventListener("click", () => {
+          const open = side.classList.toggle("open");
+          menu.setAttribute("aria-expanded", String(open));
+        });
+        links.forEach((link) =>
+          link.addEventListener("click", () => {
+            closeMenu();
+            const target = document.getElementById(link.hash.slice(1));
+            requestAnimationFrame(() => {
+              target.focus({ preventScroll: true });
+              current();
+            });
+          }),
+        );
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && side.classList.contains("open")) {
+            closeMenu();
+            menu.focus();
+          }
+        });
+        let queued = false;
+        function schedule() {
+          if (queued) return;
+          queued = true;
+          requestAnimationFrame(() => {
+            current();
+            queued = false;
+          });
+        }
+        window.addEventListener("scroll", schedule, { passive: true });
+        window.addEventListener("resize", schedule);
+        window.addEventListener("hashchange", schedule);
+        printButton.addEventListener("click", () => window.print());
+        mode("both");
+      })();
+    </script>
+  </body>
+</html>

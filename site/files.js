@@ -1,5 +1,6 @@
-// Tự động sinh bởi sync.js lúc 2026-11-20T01:55:34.842Z
+// Tự động sinh bởi sync.js lúc 2026-11-30T04:43:12.833Z
 window.__INITIAL_SITE_FILES__ = [
+  "04-CADINVO-CRM-review-NL-VI.html",
   "03-microsoft-entra-setup-guide.html",
   "02-huong-dan-kickcooking.html",
   "01-n8n-server-cleanup-report.html",
