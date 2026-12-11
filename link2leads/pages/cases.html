@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head><meta charset="utf-8"/><meta content="default-src 'none'; img-src 'self' file: data: blob:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; script-src 'unsafe-inline'; media-src 'self' file: data:; connect-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'" http-equiv="Content-Security-Policy"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Klantcases: wat onze campagnes opleveren | Link2Leads</title>
+<meta content="Drie cases met de cijfers erbij: €84.000 pipeline uit een campagne van €5.085, 15 positieve reacties in twee weken en een eigen landingspagina per prospect." name="description"/>
+<meta content="index, follow, max-snippet:-1" name="robots"/>
+<meta content="article" property="og:type"/>
+<meta content="https://www.link2leads.nl/cases" property="og:url"/>
+<meta content="Klantcases Link2Leads" property="og:title"/>
+<meta content="Pipeline, kosten per afspraak, reply rates en segmentatie. Onze eigen campagnes, met de cijfers erbij." property="og:description"/>
+<meta content="https://www.link2leads.nl/og-image.png" property="og:image"/>
+<meta content="nl_NL" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="../assets/a226e0fc0d0f-favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../assets/3d1c93aae464-favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/1293d83a7cdd-apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../assets/074fb0bd6d64-css2.css" rel="stylesheet"/>
+<link href="../assets/569a2db8cda6-l2l-page.css" rel="stylesheet"/>
+<link href="../assets/77b033604a4a-l2l-visuals.css" rel="stylesheet"/>
+<style>
+/* ═══════════ CASES ═══════════ */
+.cs-hero-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0 8px;}
+.cs-metric{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 22px;}
+.cs-metric b{display:block;font-size:clamp(26px,3.6vw,34px);font-weight:800;letter-spacing:-1.2px;color:var(--white);line-height:1;}
+.cs-metric b .blue{color:var(--accent2);}
+.cs-metric > span{display:block;margin-top:9px;font-size:14px;line-height:1.45;color:var(--muted);}
+
+.cs-list{display:grid;gap:18px;margin-top:36px;}
+.cs-tile{display:block;background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px 30px;
+  transition:border-color .2s,transform .2s;}
+.cs-tile:hover{border-color:rgba(47,111,237,.38);transform:translateY(-2px);}
+.cs-tile-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;}
+.cs-tile-logo{width:34px;height:34px;border-radius:9px;object-fit:cover;flex-shrink:0;}
+.cs-tile-mono{width:34px;height:34px;border-radius:9px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  background:rgba(47,111,237,.16);border:1px solid rgba(47,111,237,.3);color:var(--accent2);font-weight:800;font-size:14px;letter-spacing:.5px;}
+.cs-tile-kind{font-family:var(--f);font-weight:700;font-size:12.5px;letter-spacing:.2px;color:var(--muted);}
+.cs-tile h2{font-size:clamp(20px,2.8vw,25px);line-height:1.24;letter-spacing:-.7px;font-weight:800;color:var(--white);margin:0 0 10px;}
+.cs-tile h2 .blue{color:var(--accent2);}
+.cs-tile p{font-size:15px;line-height:1.65;color:rgba(240,239,237,.68);margin:0;}
+.cs-tile-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px;padding-top:16px;border-top:1px solid var(--border);}
+.cs-tile-fact b{display:block;font-size:19px;font-weight:800;letter-spacing:-.5px;color:var(--white);line-height:1.1;}
+.cs-tile-fact span{display:block;margin-top:4px;font-size:13.5px;color:var(--muted);}
+.cs-tile-more{display:inline-block;margin-top:18px;font-size:14.5px;font-weight:700;color:var(--accent2);}
+
+.cs-fact-grid{display:grid;grid-template-columns:170px 1fr;gap:12px 18px;background:var(--card);border:1px solid var(--border);
+  border-radius:14px;padding:22px 24px;margin-top:26px;font-size:15px;}
+.cs-fact-grid dt{font-family:var(--f);font-weight:700;font-size:12.5px;letter-spacing:.2px;color:var(--muted);padding-top:3px;}
+.cs-fact-grid dd{margin:0;color:rgba(240,239,237,.82);line-height:1.55;}
+.cs-fact-grid dd strong{color:var(--white);font-weight:600;}
+
+.cs-quote-box{background:linear-gradient(160deg,rgba(47,111,237,.13),rgba(14,16,26,.55));border:1px solid rgba(47,111,237,.28);
+  border-radius:18px;padding:30px 32px;margin-top:36px;}
+.cs-quote-box p{font-size:19px;line-height:1.6;color:var(--white);margin:0;font-weight:500;letter-spacing:-.2px;}
+.cs-quote-by{display:flex;align-items:center;gap:11px;margin-top:20px;font-size:14px;color:var(--muted);}
+.cs-quote-by img{width:32px;height:32px;border-radius:8px;object-fit:cover;}
+
+.cs-steps{list-style:none;padding:0;display:grid;gap:12px;margin-top:24px;counter-reset:csstep;}
+.cs-steps li{position:relative;background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:18px 22px 18px 58px;font-size:15.5px;line-height:1.65;color:rgba(240,239,237,.78);margin:0;}
+.cs-steps li::before{counter-increment:csstep;content:counter(csstep);position:absolute;left:20px;top:17px;
+  width:24px;height:24px;border-radius:50%;background:rgba(47,111,237,.16);border:1px solid rgba(47,111,237,.32);
+  color:var(--accent2);font-size:13.5px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.cs-steps li strong{color:var(--white);font-weight:600;}
+
+.cs-src{margin-top:20px;font-size:14px;line-height:1.6;color:var(--muted);}
+.cs-src a{color:var(--accent2);text-decoration:underline;text-underline-offset:3px;}
+
+@media(max-width:760px){
+  .cs-hero-metrics{grid-template-columns:1fr;gap:10px;}
+  .cs-metric{padding:16px 18px;}
+  .cs-fact-grid{grid-template-columns:1fr;gap:4px 0;padding:20px;}
+  .cs-fact-grid dd{margin-bottom:12px;}
+  .cs-tile{padding:24px 22px;}
+  .cs-quote-box{padding:24px 22px;}
+  .cs-quote-box p{font-size:17px;}
+}
+
+/* ── foto bij een case ── */
+
+/* ── 3. Bewegende achtergrond, gelijk aan de homepage ── */
+#bg-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;display:block;}
+body > *:not(#bg-canvas):not(nav):not(footer ~ *){position:relative;z-index:1;}
+@media(prefers-reduced-motion:reduce){#bg-canvas{display:none;}}
+
+/* ── Blauwe accenten in koppen: verloop van blauw naar lichtblauw, overal gelijk ── */
+html body .blue{
+  background:linear-gradient(135deg,#2F6FED 0%,#7EB3FF 100%) !important;
+  -webkit-background-clip:text !important;background-clip:text !important;
+  -webkit-text-fill-color:transparent !important;color:transparent !important;}
+/* de 2 in de merknaam blijft een vlakke kleur */
+html body .l2b i{background:none !important;-webkit-text-fill-color:#2F6FED !important;color:#2F6FED !important;}
+html body .btn-solid .l2b i,html body .cs-sticker .l2b i,html body .ct-sticker .l2b i,
+html body .l2b-onblue .l2b i,html body [class*="btn-primary"] .l2b i{
+  -webkit-text-fill-color:#BFD4FF !important;color:#BFD4FF !important;}
+
+/* ── 4. Geen zijwaarts scrollen en geen lege ruimte onder de footer ──
+   overflow-x:clip in plaats van hidden, want hidden maakt in Safari op iOS
+   een extra scrollgebied aan. overscroll-behavior stopt het doorveren. */
+html,body{overflow-x:clip !important;}
+html{overscroll-behavior-y:none;}
+body{overscroll-behavior-y:none;min-height:0 !important;}
+footer.l2f{margin-bottom:0 !important;}
+
+/* ── 5. Brede tabellen: laat zien dat je opzij kunt scrollen ── */
+.l2l-tw{position:relative;}
+.l2l-tw::after{content:"";position:absolute;top:1px;right:1px;bottom:1px;width:54px;pointer-events:none;
+  border-radius:0 14px 14px 0;opacity:1;transition:opacity .25s ease;
+  background:linear-gradient(90deg,rgba(13,17,28,0),rgba(13,17,28,.95));}
+.l2l-tw.is-eind::after{opacity:0;}
+.l2l-swipe{font-size:13px;font-weight:600;color:#5B8FF5;margin:0 0 10px;transition:opacity .25s ease;}
+.l2l-swipe.is-weg{opacity:0;}
+.l2l-swipe i{font-style:normal;display:inline-block;animation:l2lSwipe 1.6s ease-in-out infinite;}
+@keyframes l2lSwipe{0%,100%{transform:translateX(0);}50%{transform:translateX(5px);}}
+@media(prefers-reduced-motion:reduce){.l2l-swipe i{animation:none;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.link2leads.nl/cases#page",
+      "name": "Klantcases Link2Leads",
+      "description": "Campagnes van Link2Leads met de cijfers erbij: pipeline, kosten per afspraak, reply rates en segmentatie.",
+      "inLanguage": "nl-NL",
+      "url": "https://www.link2leads.nl/cases"
+    },
+    {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://www.link2leads.nl/cases/softwarebedrijf",
+          "name": "Softwarebedrijf: 84.000 euro pipeline uit 5.085 euro campagne-investering"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://www.link2leads.nl/cases/miju-marketing",
+          "name": "MIJU-marketing: 15 positieve reacties in de eerste twee weken"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://www.link2leads.nl/cases/landingspagina-per-prospect",
+          "name": "Een eigen landingspagina per prospect"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Link2Leads",
+          "item": "https://www.link2leads.nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resultaten",
+          "item": "https://www.link2leads.nl/cases"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style id="l2l-shared">
+/* Link2Leads, gedeelde stijl voor alle pagina's.
+   1. Merknaam: Link (wit, recht) 2 (blauw, schuin) Leads/Talent/Group (wit, recht)
+   2. Footer (class l2f), zelfde opbouw op elke pagina */
+
+/* ── 1. Merknaam ── */
+html body span.l2b,html body .l2b{color:#F0EFED !important;font-style:normal !important;white-space:nowrap;
+  -webkit-text-fill-color:#F0EFED;background:none;}
+html body .l2b i{color:#2F6FED !important;-webkit-text-fill-color:#2F6FED;font-style:italic !important;
+  display:inline-block;padding:0 .06em 0 .01em;margin-right:-.02em;}
+/* op blauwe vlakken: lichtblauw zodat de 2 zichtbaar blijft */
+html body .btn-solid .l2b i,html body .cs-sticker .l2b i,html body .ct-sticker .l2b i,html body .l2b-onblue .l2b i,
+html body [class*="btn-primary"] .l2b i{color:#BFD4FF !important;-webkit-text-fill-color:#BFD4FF;}
+
+/* ── 2. Footer ── */
+footer.l2f{position:relative;z-index:1;margin:0;border-top:1px solid rgba(255,255,255,.08) !important;
+  background:#07080B;padding:64px 24px 30px;color:#F0EFED;font-family:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+.l2f a{color:inherit;text-decoration:none;}
+.l2f-wrap{max-width:1140px;margin:0 auto;}
+
+.l2f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;align-items:start;padding-bottom:44px;}
+.l2f-logo{display:inline-block;font-size:22px;font-weight:800;letter-spacing:-.5px;line-height:1;}
+.l2f-tag{margin:14px 0 22px;max-width:300px;font-size:14.5px;line-height:1.65;color:#8A919E;}
+.l2f-contact{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.l2f-contact a{display:inline-flex;align-items:center;gap:11px;font-size:14.5px;font-weight:500;
+  color:rgba(240,239,237,.8);transition:color .2s;}
+.l2f-contact a:hover{color:#fff;}
+.l2f-ico{width:32px;height:32px;border-radius:9px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  background:rgba(47,111,237,.13);border:1px solid rgba(47,111,237,.22);color:#5B8FF5;transition:background .2s,color .2s;}
+.l2f-ico svg{width:15px;height:15px;display:block;}
+.l2f-contact a:hover .l2f-ico{background:#2F6FED;color:#fff;border-color:#2F6FED;}
+
+.l2f-title{font-size:13.5px;font-weight:800;letter-spacing:.2px;color:#5B8FF5;margin:4px 0 18px;}
+.l2f-links{list-style:none;margin:0;padding:0;display:grid;gap:11px;}
+.l2f-links a{font-size:14.5px;color:rgba(240,239,237,.64);transition:color .2s;}
+.l2f-links a:hover{color:#fff;}
+
+/* Groepsblok */
+.l2f-group{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:14px;align-items:stretch;
+  padding:22px;border-radius:18px;background:linear-gradient(135deg,rgba(47,111,237,.09),rgba(255,255,255,.02) 55%);
+  border:1px solid rgba(255,255,255,.08);}
+.l2f-gh{display:flex;flex-direction:column;justify-content:center;padding:4px 8px 4px 4px;}
+.l2f-gh small{display:block;font-size:13px;font-weight:600;color:#8A919E;margin-bottom:4px;}
+.l2f-gh a.l2f-gname{display:inline-flex;align-items:center;gap:8px;font-size:21px;font-weight:800;letter-spacing:-.5px;line-height:1.15;}
+.l2f-gh a.l2f-gname svg{width:15px;height:15px;color:#8A919E;transition:color .2s,transform .2s;}
+.l2f-gh a.l2f-gname:hover svg{color:#5B8FF5;transform:translate(2px,-2px);}
+.l2f-gh p{margin:8px 0 0;font-size:14px;line-height:1.55;color:#8A919E;max-width:330px;}
+.l2f-sis{position:relative;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:16px 44px 16px 18px;
+  border-radius:13px;background:rgba(8,9,12,.55);border:1px solid rgba(255,255,255,.08);
+  transition:border-color .2s,background .2s;}
+a.l2f-sis:hover{border-color:rgba(47,111,237,.5);background:rgba(47,111,237,.08);}
+.l2f-sis b{font-size:16px;font-weight:800;letter-spacing:-.3px;}
+.l2f-sis span.d{font-size:13.5px;line-height:1.45;color:#8A919E;}
+.l2f-sis .l2f-here{position:absolute;top:14px;right:14px;font-size:11.5px;font-weight:700;color:#7EE2A8;
+  background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.24);border-radius:100px;padding:2px 8px;}
+.l2f-sis > svg{position:absolute;top:16px;right:16px;width:15px;height:15px;color:#8A919E;transition:color .2s,transform .2s;}
+a.l2f-sis:hover > svg{color:#5B8FF5;transform:translate(2px,-2px);}
+
+/* Onderbalk */
+.l2f-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px 28px;flex-wrap:wrap;
+  margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.07);
+  font-size:13px;line-height:1.6;color:rgba(240,239,237,.46);}
+
+.l2f-legal{display:block;font-style:normal;}
+.l2f-legal > span{display:block;}
+.l2f-legal > span + span{margin-top:6px;}
+.l2f-legal .l2f-i{white-space:nowrap;}
+.l2f-legal .l2f-dot{padding:0 9px;color:rgba(255,255,255,.24);}
+.l2f-legal a .l2b i{display:inline;padding:0;margin:0;}
+.l2f-legal a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.2);text-underline-offset:3px;}
+.l2f-legal a:hover{text-decoration-color:currentColor;}
+
+.l2f a:focus-visible{outline:2px solid #5B8FF5;outline-offset:3px;border-radius:6px;}
+
+@media(max-width:980px){
+  .l2f-top{grid-template-columns:1fr 1fr 1fr;gap:36px 32px;}
+  .l2f-brand{grid-column:1 / -1;}
+  .l2f-tag{max-width:520px;}
+  .l2f-group{grid-template-columns:1fr 1fr;}
+  .l2f-gh{grid-column:1 / -1;padding:2px 2px 6px;}
+}
+@media(max-width:640px){
+  footer.l2f{padding:48px 20px 28px;}
+  .l2f-top{grid-template-columns:1fr 1fr;gap:32px 24px;padding-bottom:34px;}
+  .l2f-top > div:last-child{grid-column:1 / -1;}
+  .l2f-group{grid-template-columns:1fr;padding:18px;}
+  .l2f-bottom{flex-direction:column;align-items:flex-start;}
+  .l2f-legal .l2f-dot{display:none;}
+  .l2f-legal .l2f-i{display:block;}
+  .l2f-legal .l2f-i + .l2f-i{margin-top:4px;}
+}
+
+/* ── 3. Menubalk (class l2n), identiek op elke pagina ── */
+html body nav.l2n{position:fixed !important;top:20px !important;left:0 !important;right:0 !important;bottom:auto !important;
+  z-index:200 !important;display:flex !important;justify-content:center !important;align-items:flex-start !important;
+  padding:0 24px !important;margin:0 !important;width:auto !important;height:auto !important;min-height:0 !important;max-width:none !important;
+  background:none !important;border:0 !important;box-shadow:none !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important;
+  transform:none !important;pointer-events:none;font-family:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  transition:top .3s ease;}
+html body nav.l2n .l2n-inner{pointer-events:all;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  width:100%;max-width:1100px;margin:0;background:rgba(10,12,18,.75);
+  backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);
+  border:1px solid rgba(255,255,255,.10);border-radius:100px;padding:8px 8px 8px 24px;
+  box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 0 1px rgba(47,111,237,.06),inset 0 1px 0 rgba(255,255,255,.05);
+  transition:background .3s ease,border-color .3s ease,box-shadow .3s ease;}
+html body nav.l2n.scrolled .l2n-inner{background:rgba(8,9,12,.92);border-color:rgba(255,255,255,.13);
+  box-shadow:0 12px 40px rgba(0,0,0,.7),0 0 0 1px rgba(47,111,237,.1);}
+html body nav.l2n a{text-decoration:none !important;}
+html body nav.l2n .l2n-logo{font-size:17px;font-weight:800;letter-spacing:-.5px;line-height:1;white-space:nowrap;margin:0 8px 0 0;padding:0;background:none;}
+html body nav.l2n .l2n-links{display:flex;flex:1;align-items:center;justify-content:center;gap:4px;list-style:none;margin:0;padding:0;}
+html body nav.l2n .l2n-links li{list-style:none;margin:0;padding:0;}
+html body nav.l2n .l2n-links li::before,html body nav.l2n .l2n-links li::marker{content:none !important;display:none !important;}
+html body nav.l2n .l2n-links a{display:block;font-size:14px;font-weight:500;line-height:1.2;color:rgba(255,255,255,.7) !important;
+  padding:8px 14px;border-radius:100px;white-space:nowrap;background:none;transition:color .2s,background .2s;}
+html body nav.l2n .l2n-links a:hover,html body nav.l2n .l2n-links a.is-active{color:#F0EFED !important;background:rgba(255,255,255,.07);}
+html body nav.l2n .l2n-cta{display:inline-block;background:#2F6FED;color:#fff !important;font-size:14px;font-weight:700;line-height:1.2;
+  padding:10px 20px;border-radius:100px;white-space:nowrap;flex-shrink:0;border:0;transition:opacity .2s,transform .15s;}
+html body nav.l2n .l2n-cta:hover{opacity:.9;transform:translateY(-1px);}
+html body nav.l2n .l2n-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;margin:0;border-radius:6px;
+  background:transparent;border:0;transition:background .2s;}
+html body nav.l2n .l2n-burger:hover{background:rgba(255,255,255,.06);}
+html body nav.l2n .l2n-burger span{display:block;width:22px;height:2px;background:#F0EFED;border-radius:2px;transition:transform .3s,opacity .3s;}
+html body nav.l2n .l2n-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+html body nav.l2n .l2n-burger.open span:nth-child(2){opacity:0;}
+html body nav.l2n .l2n-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+html body nav.l2n a:focus-visible,html body nav.l2n button:focus-visible{outline:2px solid #5B8FF5;outline-offset:2px;}
+html body .l2n-menu{display:none;position:fixed !important;top:88px;left:12px;right:12px;z-index:9999 !important;box-sizing:border-box;
+  border-radius:16px;background:rgba(8,9,12,.98);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.1);padding:24px;flex-direction:column;gap:0;
+  font-family:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+html body .l2n-menu.open{display:flex;}
+html body .l2n-menu a{display:block;padding:16px 0;font-size:18px;font-weight:600;line-height:1.3;color:rgba(255,255,255,.75);
+  border-bottom:1px solid rgba(255,255,255,.1);text-decoration:none;transition:color .2s;}
+html body .l2n-menu a:hover{color:#F0EFED;}
+html body .l2n-menu a.l2n-mcta{margin-top:20px;background:#2F6FED;color:#fff;text-align:center;padding:16px;border-radius:100px;font-weight:700;border-bottom:0;}
+@media(max-width:1080px){
+  html body nav.l2n .l2n-links,html body nav.l2n .l2n-cta{display:none;}
+  html body nav.l2n .l2n-burger{display:flex;}
+  html body nav.l2n .l2n-inner{padding:8px 8px 8px 18px;}
+}
+@media(max-width:768px){
+  html body nav.l2n{top:12px !important;padding:0 12px !important;}
+  html body nav.l2n .l2n-inner{border-radius:20px;}
+  html body .l2n-menu{top:80px;}
+}
+</style>
+<style>.reveal,.reveal-up,[data-reveal],.l2l-reveal,[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important;transform:none!important}</style><link rel="stylesheet" href="../assets/scrollbar.css">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+<nav aria-label="Hoofdmenu" class="l2n">
+<div class="l2n-inner">
+<a aria-label="Link2Leads, naar de homepage" class="l2n-logo" href="link2leads.html"><span class="l2b">Link<i>2</i>Leads</span></a>
+<ul class="l2n-links"><li><a href="link2leads.html#zowerkthet">Zo werkt het</a></li><li><a aria-current="page" class="is-active" href="cases.html">Resultaten</a></li><li><a href="link2leads.html#pakketten">Pakketten</a></li><li><a href="link2leads.html#reviews">Reviews</a></li><li><a href="link2leads.html#contact">Contact</a></li></ul>
+<a class="l2n-cta" href="link2leads.html#plan">Gratis fitcheck</a>
+<button aria-controls="l2nMenu" aria-expanded="false" aria-label="Menu openen" class="l2n-burger" id="l2nBurger" type="button"><span></span><span></span><span></span></button>
+</div>
+</nav>
+<div class="l2n-menu" id="l2nMenu"><a href="link2leads.html#zowerkthet" onclick="l2nClose()">Zo werkt het</a><a href="cases.html" onclick="l2nClose()">Resultaten</a><a href="link2leads.html#pakketten" onclick="l2nClose()">Pakketten</a><a href="link2leads.html#reviews" onclick="l2nClose()">Reviews</a><a href="link2leads.html#contact" onclick="l2nClose()">Contact</a><a class="l2n-mcta" href="link2leads.html#plan" onclick="l2nClose()">Doe de gratis fitcheck</a></div>
+<main class="page-wrap page-wide">
+<div class="crumb"><a href="link2leads.html"><span class="l2b">Link<i>2</i>Leads</span></a> / Resultaten</div>
+<h1 class="page-h">Praatjes vullen <span class="blue">geen gaatjes</span></h1>
+<p class="page-lede">Geen gemiddelden en geen benchmarks van iemand anders. Dit zijn campagnes die Link2Leads zelf heeft gedraaid, met de investering, de cijfers en de aanpak erbij. Klik door voor de volledige case.</p>
+<p class="page-lede" style="margin-top:-8px;">Liever horen wat klanten zelf zeggen? <a href="link2leads.html#reviews" style="color:var(--accent2);text-decoration:underline;text-underline-offset:3px;">Bekijk al onze reviews</a>, met een 4,8 op Google.</p>
+<div class="cs-hero-metrics">
+<div class="cs-metric"><b>1.500.000+</b><span>Mails verzonden namens klanten</span></div>
+<div class="cs-metric"><b><span class="blue">76%</span></b><span>Hoogste open rate op een lopende campagne</span></div>
+<div class="cs-metric"><b>3,4x</b><span>Verschil in reacties tussen het sterkste en het zwakste segment binnen dezelfde campagne</span></div>
+</div>
+<p class="small-note" style="margin-top:14px;">Uitgelezen uit onze verzendsoftware op 2 september 2026, over alle campagnes die op dat moment liepen.</p>
+<div class="cs-list">
+<a class="cs-tile" href="cases-softwarebedrijf.html">
+<div aria-hidden="true" class="cs-cover">
+<div class="viz">
+<span class="viz-glow"></span>
+<div class="viz-body" style="height:100%;display:flex;flex-direction:column;justify-content:flex-end;">
+<div class="viz-chart" style="height:96px;">
+<div style="height:33%"></div><div style="height:56%"></div><div style="height:67%"></div>
+<div style="height:78%"></div><div style="height:89%"></div><div style="height:100%"></div>
+</div>
+<div class="viz-axis"><span>wk 1-2</span><span>3-4</span><span>5-6</span><span>7-8</span><span>9-10</span><span>11-13</span></div>
+</div>
+</div>
+</div>
+<div class="cs-tile-top">
+<img alt="" class="cs-tile-logo" height="34" loading="eager" src="data:image/jpeg;base64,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" width="34"/>
+<span class="cs-tile-kind">Case study · Softwarebedrijf · Scale-pakket</span>
+</div>
+<h2><span class="blue">€84.000 pipeline</span> uit €5.085 campagne-investering</h2>
+<p>Nieuwe klanten kwamen hier via-via binnen, zonder structurele acquisitie. In 90 dagen stonden er 38 gekwalificeerde afspraken, waarvan de eerste op dag 1 na livegang.</p>
+<div class="cs-tile-facts">
+<div class="cs-tile-fact"><b>38</b><span>Gekwalificeerde afspraken</span></div>
+<div class="cs-tile-fact"><b>€134</b><span>Kosten per afspraak</span></div>
+<div class="cs-tile-fact"><b>16,5x</b><span>Pipeline ten opzichte van de investering</span></div>
+</div>
+<span class="cs-tile-more">Lees de volledige case →</span>
+</a>
+<a class="cs-tile" href="cases-miju-marketing.html">
+<div aria-hidden="true" class="cs-cover">
+<div class="viz">
+<span class="viz-glow"></span>
+<div class="viz-body" style="padding:16px 20px;">
+<div class="viz-lanes" style="gap:8px;">
+<div class="viz-lane" style="padding:11px 14px;"><div><span class="viz-lane-name">Segment 1</span><span class="viz-lane-meter"><i style="width:100%"></i></span></div><div class="viz-lane-n" style="font-size:15px;">↑<small>Meer volume</small></div></div>
+<div class="viz-lane" style="padding:11px 14px;"><div><span class="viz-lane-name">Segment 2</span><span class="viz-lane-meter"><i style="width:58%"></i></span></div><div class="viz-lane-n" style="font-size:15px;">↻<small>Insteek aangepast</small></div></div>
+<div class="viz-lane" style="padding:11px 14px;"><div><span class="viz-lane-name">Segment 3</span><span class="viz-lane-meter"><i style="width:22%"></i></span></div><div class="viz-lane-n" style="font-size:15px;color:var(--muted)">×<small>Gestopt</small></div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="cs-tile-top">
+<img alt="" class="cs-tile-logo" height="34" loading="eager" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAA4ADgDASIAAhEBAxEB/8QAGwABAAIDAQEAAAAAAAAAAAAAAAYHBAUIAQP/xAAzEAABAwQABAQDBwUBAAAAAAABAgMEAAUGEQcSITETIkFhFVFxCBQjJDJCgRZSYqHB0f/EABkBAAMBAQEAAAAAAAAAAAAAAAAEBQIDBv/EACkRAAEDAwIFAwUAAAAAAAAAAAEAAgMEESESMQUiQWFxI1GhJDLB0fD/2gAMAwEAAhEDEQA/AOVKUpQhKUpQhKzIduky4kuU03+WipCnXT0SnZ0kb+ZPYf8AlbzAcNn5jdRHiAtRGyDIkqHlbH/VH0FS/jOuBj8O2YfY0BuNHH3qUf3OOEaSVH1Otn+RU+WvaKhtJHl5yew9z56JplMTEZn4aNu5VUUpSqCVVn8FeFrXEhF7ckXtNpatiWlqWpjxAoL5u/mGtcv+6iucYhOxTOJ+MvBUiVHfDTSko14wVooUB/kCOnvVrfZ12OG3FwpJBFo2CPT8N6rDxu3W3PE4ZxWujrQbsUF0XoHut+MNtq16nZKvpyihCgGUfZ3+AWm2yXMlQ9JkXCJbn2URejDjykg9efry8wPYb9qis3g7OY4l3LGWJZfgW5Tf3i4FrkACkJXoJ2fN5ta371b+NXyVk/CiHepR/Mz86jvkHqE7fb5U/QDQ/ipqVy71nWTWaFGcfn2wtOSnilLbbhcQCnR33100f7alcWqaqCH6SMucevt3t17fKcoooZJPWdYD5XxxTD4Noxe1t2pSY8V6YmIEcm1FRJBWpW+p6VyvxqsdwsnEm/MXBbsnUjaZSmS2lwFIICe/QA67+ldmSm149jViZuvK0+m6okKbSoKKUAkk9PkCK0/E3G8jnqnvYxbYt1+IlPgrddQGmtpAKlhR6ga3ob3UuijNJzxR6pXadVzkXFyTe9s7p2ocJ+V77MF7Yxjb4XJvEjh9/RlixK4/Efvnx6EJnh+DyeD5UHl3s836+/TtSp59qiTEinCsZamMy7hZLb4ExTJHKlZCBrp2PkJ16AilepUZUbHlyY7brceQ8026OVxKFlIWPkQO/c161OltRXIzUp9EdzqtpLhCFfUdjWPShCyWp8tphLLUp9DKVhwNpcISFDsrW+/vUy4UQrlkGeRgmdNQE/jynkPKCyhOuhUDvqdD+aglXxwwVBwHh3IyW8DUi4q/Aa/e4kb5Ej6nZJ+WjUzi9S+npiIsvdyt8n9bpyhhbLKNf2jJ8BT3iFlULELQqZMWZU94FMZlayVOK+Z31CR6muZpWWX+RJkvG7z2zIUVLQ0+tCDv05Qda9q+eV5DOye8vXK5Oczi+iED9LafRKfYVp648H4UKCPU83kdufwP7K3XVhqXWbho2C9UorUVKJUonZJOyTSvKVZSCUpShCyba2w7PYRMdLUXmBdWBshI76HqddvetxmmTSMluKHFJ8CDHQGYkVJ8rLY6AfXoNmlK5GJrpBIdxt2vuth5DS0bFR6lKV1WEpSlCF//2Q==" width="34"/>
+<span class="cs-tile-kind">Case study · MIJU-marketing · Growth-pakket</span>
+</div>
+<h2><span class="blue">15 positieve reacties</span> in de eerste twee weken</h2>
+<p>Drie verschillende koperstypes in dezelfde doelgroep, met een campagne die niemand echt aansprak. Opgesplitst in drie aparte campagnes met een eigen lijst en een eigen insteek.</p>
+<div class="cs-tile-facts">
+<div class="cs-tile-fact"><b>15</b><span>Positieve reacties</span></div>
+<div class="cs-tile-fact"><b>14</b><span>Dagen tot de vijftiende reactie</span></div>
+<div class="cs-tile-fact"><b>3</b><span>Segmenten met een eigen boodschap</span></div>
+</div>
+<span class="cs-tile-more">Lees de volledige case →</span>
+</a>
+<div class="cs-tile cs-tile-static">
+<div aria-hidden="true" class="cs-cover"><div class="viz"><span class="viz-glow"></span><div class="viz-body" style="height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;"><b style="font-size:58px;font-weight:800;letter-spacing:-2px;line-height:1;background:linear-gradient(135deg,#7EB3FF,#2F6FED);-webkit-background-clip:text;background-clip:text;color:transparent">118</b><span style="font-size:13px;color:rgba(255,255,255,.6)">positieve reacties</span></div></div></div>
+<div class="cs-tile-top">
+<img alt="" class="cs-tile-logo" height="34" loading="eager" src="../assets/6ba7705f5cc5-crudenvision-0b21aab9.jpg" style="background:#fff;border-radius:8px;object-fit:contain" width="34"/>
+<span class="cs-tile-kind">Case study · Aanvragen voor de bouw · drie campagnes</span>
+</div>
+<h2><span class="blue">118 positieve reacties</span> van bouwbedrijven</h2>
+<p>CrudenVision helpt dakdekkers en aannemers aan een vaste stroom aanvragen. Die bedrijven waren vaak afhankelijk van via-via of platforms zoals Werkspot. We schreven korte mails vanuit Rafael zelf, met een concreet voorbeeld van een dakdekker en een vraag waarop ja of nee genoeg is. Na elke ronde hebben we de lijst verder aangescherpt.</p>
+<div class="cs-tile-facts"><div class="cs-tile-fact"><b>118</b><span>Positieve reacties</span></div><div class="cs-tile-fact"><b>32</b><span>In de eerste twee weken</span></div><div class="cs-tile-fact"><b>52.712</b><span>Mails verstuurd</span></div></div>
+</div>
+<div class="cs-tile cs-tile-static">
+<div aria-hidden="true" class="cs-cover"><div class="viz"><span class="viz-glow"></span><div class="viz-body" style="height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;"><b style="font-size:58px;font-weight:800;letter-spacing:-2px;line-height:1;background:linear-gradient(135deg,#7EB3FF,#2F6FED);-webkit-background-clip:text;background-clip:text;color:transparent">42</b><span style="font-size:13px;color:rgba(255,255,255,.6)">positieve reacties in 14 dagen</span></div></div></div>
+<div class="cs-tile-top">
+<img alt="" class="cs-tile-logo" height="34" loading="eager" src="../assets/37093f709359-vip-isolutions-df583501.png" style="background:#fff;border-radius:8px;object-fit:contain" width="34"/>
+<span class="cs-tile-kind">Case study · Isolatie · Nederland en België</span>
+</div>
+<h2><span class="blue">42 positieve reacties</span> in 14 dagen</h2>
+<p>VIP Isolutions levert ultradunne isolatie. Het product is minder bekend dan standaard isolatie en vraagt dus meer uitleg. We zetten twee campagnes op: één voor bouwbedrijven en renovatie, één alleen voor architecten. Elke opvolgmail ging in op één bezwaar dat ze vaak horen.</p>
+<div class="cs-tile-facts"><div class="cs-tile-fact"><b>42</b><span>Positieve reacties in 14 dagen</span></div><div class="cs-tile-fact"><b>64</b><span>Positieve reacties in totaal</span></div><div class="cs-tile-fact"><b>2</b><span>Doelgroepen met een eigen campagne</span></div></div>
+</div>
+<div class="cs-tile cs-tile-static">
+<div aria-hidden="true" class="cs-cover"><div class="viz"><span class="viz-glow"></span><div class="viz-body" style="height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;"><b style="font-size:58px;font-weight:800;letter-spacing:-2px;line-height:1;background:linear-gradient(135deg,#7EB3FF,#2F6FED);-webkit-background-clip:text;background-clip:text;color:transparent">12</b><span style="font-size:13px;color:rgba(255,255,255,.6)">positieve reacties in drie weken</span></div></div></div>
+<div class="cs-tile-top">
+<img alt="" class="cs-tile-logo" height="34" loading="eager" src="../assets/e6fc15690346-quickgoot-ba424b9d.webp" style="background:#fff;border-radius:8px;object-fit:contain" width="34"/>
+<span class="cs-tile-kind">Case study · Prefab dakgoten · Nederland en Vlaanderen</span>
+</div>
+<h2><span class="blue">12 positieve reacties</span> in drie weken</h2>
+<p>QuickGoot maakt prefab dakgoten en wilde meer dakdekkers en aannemers bereiken. We maakten een lijst met alleen persoonlijke adressen van dakdekkers en aannemers, en schreven korte mails over één product.</p>
+<div class="cs-tile-facts"><div class="cs-tile-fact"><b>12</b><span>Positieve reacties</span></div><div class="cs-tile-fact"><b>1.980</b><span>Mails verstuurd</span></div><div class="cs-tile-fact"><b>17%</b><span>Van alle reacties was positief</span></div></div>
+</div>
+<a class="cs-tile" href="cases-landingspagina-per-prospect.html">
+<div aria-hidden="true" class="cs-cover">
+<div class="viz">
+<span class="viz-glow"></span>
+<div class="viz-bar">
+<span class="viz-dots"><i></i><i></i><i></i></span>
+<span class="viz-url">pagina.link2leads.nl/voor/<b style="color:var(--accent2);font-weight:700;">jouwbedrijf</b></span>
+</div>
+<div class="viz-body" style="padding:16px 20px;">
+<div class="viz-lp" style="padding:14px 16px;">
+<span class="viz-lp-tag">Speciaal voor jouw bedrijf</span>
+<h4 style="font-size:17px;margin-top:10px;">Een pagina die alleen over <em>hun bedrijf</em> gaat</h4>
+<div class="viz-lp-rows" style="margin-top:11px;"><i></i><i></i></div>
+</div>
+</div>
+</div>
+</div>
+<div class="cs-tile-top">
+<span class="cs-tile-mono" style="font-size:12px;">L2L</span>
+<span class="cs-tile-kind">Case study · Onze eigen campagnes</span>
+</div>
+<h2>Een eigen landingspagina <span class="blue">per prospect</span></h2>
+<p>Wie op een link in onze mail klikt, komt op een pagina die alleen over zijn bedrijf gaat. Wij maken die pagina automatisch en de link staat vanzelf in de mail. Sommige prospects mailden zelfs terug om te zeggen hoe persoonlijk ze het vonden.</p>
+<div class="cs-tile-facts">
+<div class="cs-tile-fact"><b>1.240</b><span>Prospects met een eigen pagina</span></div>
+<div class="cs-tile-fact"><b>34%</b><span>Opende zijn eigen pagina</span></div>
+<div class="cs-tile-fact"><b>27</b><span>Afspraken in acht weken</span></div>
+</div>
+<span class="cs-tile-more">Lees de volledige case →</span>
+</a>
+</div>
+<div class="related">
+<h2>Ook interessant</h2>
+<ul>
+<li><a href="https://www.link2leads.nl/kennis/hoeveel-reacties-op-30000-mails">Hoeveel reacties krijg je op 30.000 mails?<span>De uitsplitsing per segment, met de toets erbij</span></a></li>
+<li><a href="https://www.link2leads.nl/calculator-l2l">Reken het door voor je eigen markt<span>Wat een campagne bij jouw ordergrootte oplevert</span></a></li>
+<li><a href="https://www.link2leads.nl/cold-email-bureaus-nederland">Cold email bureaus in Nederland vergeleken<span>Elf aanbieders op prijs, kanaal en verifieerbaarheid</span></a></li>
+</ul>
+</div>
+<div class="page-cta">
+<h2>Benieuwd wat dit in jouw markt oplevert?</h2>
+<p>Wij rekenen gratis uit hoeveel bedrijven er in jouw doelgroep zitten en hoeveel beslissers daarvan bereikbaar zijn.</p>
+<div class="page-cta-btns">
+<a class="btn-solid" href="link2leads.html#marktscan">Vraag de gratis marktscan aan</a>
+<a class="btn-ghost" href="link2leads.html#plan">Of plan de gratis fitcheck</a>
+</div>
+<p class="page-cta-note">Liever eerst bewijs? <a href="link2leads.html#reviews">Bekijk al onze reviews</a>. Of mail ons op <a href="mailto:info@link2leads.nl">info@link2leads.nl</a></p>
+</div>
+</main>
+<footer class="l2f">
+<div class="l2f-wrap">
+<div class="l2f-top">
+<div class="l2f-brand">
+<a aria-label="Link2Leads, naar de homepage" class="l2f-logo" href="link2leads.html"><span class="l2b">Link<i>2</i>Leads</span></a>
+<p class="l2f-tag">Koude acquisitie per e-mail, geregeld door ons. We zoeken bedrijven die bij je passen, mailen ze namens jou en sturen positieve reacties door naar jouw mailbox.</p>
+<ul class="l2f-contact">
+<li><a href="mailto:info@link2leads.nl"><span class="l2f-ico"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"><rect height="15" rx="2.5" width="19" x="2.5" y="4.5"></rect><path d="m3 7 8.13 5.42a1.6 1.6 0 0 0 1.74 0L21 7"></path></svg></span>info@link2leads.nl</a></li>
+<li><a href="tel:+31850805381"><span class="l2f-ico"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"><path d="M21 16.9v2.6a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 1.1 3.7 2 2 0 0 1 3.1 1.5h2.6a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L6.87 9.23a16 16 0 0 0 6 6l1.13-1.13a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7a2 2 0 0 1 1.7 2.05Z"></path></svg></span>085 080 5381</a></li>
+</ul>
+</div>
+<div>
+<div class="l2f-title">Dienst</div>
+<ul class="l2f-links">
+<li><a href="link2leads.html#zowerkthet">Zo werkt het</a></li>
+<li><a href="cases.html">Cases en resultaten</a></li>
+<li><a href="link2leads.html#reviews">Reviews van klanten</a></li>
+<li><a href="link2leads.html#pakketten">Pakketten en prijzen</a></li>
+<li><a href="https://www.link2leads.nl/leads">Losse leads kopen</a></li>
+<li><a href="link2leads.html#marktscan">Gratis marktscan</a></li>
+<li><a href="https://www.link2leads.nl/calculator-l2l">Omzetcalculator</a></li>
+<li><a href="link2leads.html#plan">Gratis fitcheck</a></li>
+<li><a href="link2leads.html#faq">Veelgestelde vragen</a></li>
+</ul>
+</div>
+<div>
+<div class="l2f-title">Meer lezen</div>
+<ul class="l2f-links">
+<li><a href="kennis.html">Kennisbank</a></li>
+<li><a href="https://www.link2leads.nl/kennis/wat-kost-cold-email-uitbesteden">Cold email uitbesteden</a></li>
+<li><a href="https://www.link2leads.nl/kennis/wat-kost-b2b-leadgeneratie">Kosten leadgeneratie</a></li>
+<li><a href="https://www.link2leads.nl/kennis/hoeveel-reacties-op-30000-mails">Reactie-benchmarks</a></li>
+<li><a href="https://www.link2leads.nl/kennis/koude-mails-komen-niet-aan">Deliverability</a></li>
+<li><a href="https://www.link2leads.nl/kennis/mag-koude-email-nederland">Mag koude e-mail?</a></li>
+<li><a href="https://www.link2leads.nl/kennis/acquisitie-uitbesteden">Acquisitie uitbesteden</a></li>
+<li><a href="https://www.link2leads.nl/kennis/leadgeneratie-bureau-kiezen">Bureau kiezen</a></li>
+<li><a href="https://www.link2leads.nl/cold-email-bureaus-nederland">Bureaus vergeleken</a></li>
+</ul>
+</div>
+<div>
+<div class="l2f-title">Bedrijf</div>
+<ul class="l2f-links">
+<li><a href="link2leads.html#contact">Over ons</a></li>
+<li><a href="link2leads.html#contact">Contact</a></li>
+<li><a href="https://www.link2leads.nl/algemene-voorwaarden">Algemene voorwaarden</a></li>
+<li><a href="privacy.html">Privacyverklaring</a></li>
+</ul>
+</div>
+</div>
+<div class="l2f-bottom">
+<span>© 2026 <span class="l2b">Link<i>2</i>Leads</span>. Alle rechten voorbehouden.</span>
+<address class="l2f-legal">
+<span><span class="l2b">Link<i>2</i>Leads</span> is een dienst van <a href="https://link2group.nl" rel="noopener" target="_blank"><span class="l2b">Link<i>2</i>Group</span></a></span>
+<span><span class="l2f-i">Frederik Hendrikstraat 59H, 1052 HL Amsterdam</span><span class="l2f-dot">·</span><span class="l2f-i">KvK 42025671</span><span class="l2f-dot">·</span><span class="l2f-i">BTW NL869359460B01</span></span>
+</address>
+</div>
+</div>
+</footer>
+<!-- Vaste WhatsApp-knop rechtsonder, op elke pagina. Pure HTML en CSS, geen script. -->
+<style>
+#l2l-fab{position:fixed !important;right:20px !important;bottom:20px !important;z-index:400;
+  width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:#25D366;box-shadow:0 8px 24px rgba(0,0,0,.34),0 0 0 1px rgba(255,255,255,.10);
+  -webkit-tap-highlight-color:transparent;transition:transform .18s ease,box-shadow .18s ease;}
+#l2l-fab svg{width:31px;height:31px;display:block;fill:#fff;}
+#l2l-fab:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.42),0 0 0 1px rgba(255,255,255,.14);}
+#l2l-fab:focus-visible{outline:3px solid #BFD4FF;outline-offset:3px;}
+@media (max-width:640px){#l2l-fab{right:16px !important;bottom:calc(16px + env(safe-area-inset-bottom,0px)) !important;
+  width:52px;height:52px;}#l2l-fab svg{width:28px;height:28px;}}
+@media (prefers-reduced-motion:reduce){#l2l-fab{transition:none;}#l2l-fab:hover{transform:none;}}
+</style>
+<a aria-label="Stuur ons een WhatsApp-bericht" href="https://wa.me/31850805381?text=Hoi%20Link2Leads%2C%20ik%20heb%20een%20vraag." id="l2l-fab" onclick="if(window.l2lTrack)l2lTrack('whatsapp_click');" rel="noopener" target="_blank" title="WhatsApp: 085 080 5381"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.79-1.67-2.09-.18-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.61-.93-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.45 0 1.45 1.06 2.85 1.21 3.05.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01c-1.75 0-3.47-.47-4.98-1.36l-.36-.21-3.7.97.99-3.62-.23-.37a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.45-9.43 2.52 0 4.89.98 6.67 2.76a9.37 9.37 0 0 1 2.77 6.68c0 5.2-4.24 9.42-9.43 9.42zM20.5 3.49A11.8 11.8 0 0 0 12.04 0C5.49 0 .16 5.33.16 11.88c0 2.09.55 4.13 1.59 5.93L0 24l6.34-1.66a11.83 11.83 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.42-8.42z"></path></svg></a>
+<style id="cs-static">.cs-tile-static{cursor:default}.cs-tile-static:hover{transform:none}</style>
+<script>
+(function(){
+  var nav=document.querySelector('nav.l2n'), b=document.getElementById('l2nBurger'), m=document.getElementById('l2nMenu');
+  function set(o){ if(!b||!m) return; b.classList.toggle('open',o); m.classList.toggle('open',o); b.setAttribute('aria-expanded',o?'true':'false'); }
+  window.l2nClose=function(){ set(false); };
+  if(b) b.addEventListener('click',function(){ set(!m.classList.contains('open')); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') set(false); });
+  function sc(){ if(nav) nav.classList.toggle('scrolled', window.scrollY>60); }
+  window.addEventListener('scroll',sc,{passive:true}); sc();
+})();
+</script></body>
+</html>
